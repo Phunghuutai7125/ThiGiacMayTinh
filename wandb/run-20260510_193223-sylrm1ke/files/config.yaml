@@ -1,0 +1,60 @@
+_wandb:
+    value:
+        cli_version: 0.26.1
+        e:
+            2gp8m1btga5xwq8s7gvuarr5xvmbj3mv:
+                codePath: compare_modes.py
+                codePathLocal: compare_modes.py
+                cpu_count: 14
+                cpu_count_logical: 20
+                cudaVersion: "12.7"
+                disk:
+                    /:
+                        total: "220329930752"
+                        used: "52172447744"
+                email: phunghuutai07122005@gmail.com
+                executable: C:\Users\TUF GAMING\AppData\Local\Programs\Python\Python311\python.exe
+                gpu: NVIDIA GeForce RTX 3050 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 2048
+                      memoryTotal: "4294967296"
+                      name: NVIDIA GeForce RTX 3050 Laptop GPU
+                      uuid: GPU-3ab95555-c05d-91e8-a59d-df99a2f1eb0c
+                host: PhungHuuTai
+                memory:
+                    total: "8193212416"
+                os: Windows-10-10.0.26200-SP0
+                program: D:\ThiGiacC\BTL\compare_modes.py
+                python: CPython 3.11.9
+                root: D:\ThiGiacC\BTL
+                startedAt: "2026-05-10T12:32:23.746682Z"
+                writerId: 2gp8m1btga5xwq8s7gvuarr5xvmbj3mv
+        m: []
+        python_version: 3.11.9
+        t:
+            "1":
+                - 1
+                - 5
+                - 41
+                - 53
+            "2":
+                - 1
+                - 5
+                - 41
+                - 53
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.11.9
+            "5": 0.26.1
+            "8":
+                - 3
+            "12": 0.26.1
+            "13": windows-amd64
+mode:
+    value: comparison
+model:
+    value: ViT-B/32

@@ -1,0 +1,36 @@
+{
+  "os":  "Windows-10-10.0.26200-SP0",
+  "python":  "CPython 3.11.9",
+  "startedAt":  "2026-05-09T18:30:38.554870Z",
+  "program":  "D:\\ThiGiacC\\BTL\\step2_train_wandb.py",
+  "codePath":  "step2_train_wandb.py",
+  "codePathLocal":  "step2_train_wandb.py",
+  "email":  "phunghuutai07122005@gmail.com",
+  "root":  "D:\\ThiGiacC\\BTL",
+  "host":  "PhungHuuTai",
+  "executable":  "C:\\Users\\TUF GAMING\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "cpu_count":  14,
+  "cpu_count_logical":  20,
+  "gpu":  "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "220329930752",
+      "used":  "52172333056"
+    }
+  },
+  "memory":  {
+    "total":  "8193212416"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA GeForce RTX 3050 Laptop GPU",
+      "memoryTotal":  "4294967296",
+      "cudaCores":  2048,
+      "architecture":  "Ampere",
+      "uuid":  "GPU-3ab95555-c05d-91e8-a59d-df99a2f1eb0c"
+    }
+  ],
+  "cudaVersion":  "12.7",
+  "writerId":  "4bxii808tj90e8z1fjbbi7mlenmp9wh6"
+}

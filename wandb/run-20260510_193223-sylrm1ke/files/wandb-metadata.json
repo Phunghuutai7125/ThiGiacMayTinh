@@ -1,0 +1,36 @@
+{
+  "os":  "Windows-10-10.0.26200-SP0",
+  "python":  "CPython 3.11.9",
+  "startedAt":  "2026-05-10T12:32:23.746682Z",
+  "program":  "D:\\ThiGiacC\\BTL\\compare_modes.py",
+  "codePath":  "compare_modes.py",
+  "codePathLocal":  "compare_modes.py",
+  "email":  "phunghuutai07122005@gmail.com",
+  "root":  "D:\\ThiGiacC\\BTL",
+  "host":  "PhungHuuTai",
+  "executable":  "C:\\Users\\TUF GAMING\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "cpu_count":  14,
+  "cpu_count_logical":  20,
+  "gpu":  "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "220329930752",
+      "used":  "52172447744"
+    }
+  },
+  "memory":  {
+    "total":  "8193212416"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA GeForce RTX 3050 Laptop GPU",
+      "memoryTotal":  "4294967296",
+      "cudaCores":  2048,
+      "architecture":  "Ampere",
+      "uuid":  "GPU-3ab95555-c05d-91e8-a59d-df99a2f1eb0c"
+    }
+  ],
+  "cudaVersion":  "12.7",
+  "writerId":  "2gp8m1btga5xwq8s7gvuarr5xvmbj3mv"
+}

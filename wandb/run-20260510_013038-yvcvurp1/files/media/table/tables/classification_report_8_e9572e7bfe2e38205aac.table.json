@@ -1,0 +1,1 @@
+{"columns": ["Class", "Precision", "Recall", "F1", "Support"], "data": [["NonViolence", 0.99, 0.99, 0.99, 200], ["Violence", 0.99, 0.99, 0.99, 200]]}

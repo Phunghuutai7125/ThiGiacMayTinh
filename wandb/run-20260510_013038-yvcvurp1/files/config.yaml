@@ -1,0 +1,88 @@
+_wandb:
+    value:
+        cli_version: 0.26.1
+        e:
+            4bxii808tj90e8z1fjbbi7mlenmp9wh6:
+                codePath: step2_train_wandb.py
+                codePathLocal: step2_train_wandb.py
+                cpu_count: 14
+                cpu_count_logical: 20
+                cudaVersion: "12.7"
+                disk:
+                    /:
+                        total: "220329930752"
+                        used: "52172333056"
+                email: phunghuutai07122005@gmail.com
+                executable: C:\Users\TUF GAMING\AppData\Local\Programs\Python\Python311\python.exe
+                gpu: NVIDIA GeForce RTX 3050 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 2048
+                      memoryTotal: "4294967296"
+                      name: NVIDIA GeForce RTX 3050 Laptop GPU
+                      uuid: GPU-3ab95555-c05d-91e8-a59d-df99a2f1eb0c
+                host: PhungHuuTai
+                memory:
+                    total: "8193212416"
+                os: Windows-10-10.0.26200-SP0
+                program: D:\ThiGiacC\BTL\step2_train_wandb.py
+                python: CPython 3.11.9
+                root: D:\ThiGiacC\BTL
+                startedAt: "2026-05-09T18:30:38.554870Z"
+                writerId: 4bxii808tj90e8z1fjbbi7mlenmp9wh6
+        m: []
+        python_version: 3.11.9
+        t:
+            "1":
+                - 1
+                - 5
+                - 41
+                - 53
+            "2":
+                - 1
+                - 5
+                - 41
+                - 53
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.11.9
+            "5": 0.26.1
+            "8":
+                - 3
+            "12": 0.26.1
+            "13": windows-amd64
+device:
+    value: cpu
+fps_extract:
+    value: 2
+max_frames:
+    value: 10
+model:
+    value: ViT-B/32
+n_nonviolence_prompts:
+    value: 5
+n_violence_prompts:
+    value: 5
+nonviolence_prompts:
+    value:
+        - people walking normally
+        - students studying peacefully
+        - people standing and talking calmly
+        - normal everyday activities
+        - peaceful crowd of people
+svm_C:
+    value: 10
+svm_gamma:
+    value: scale
+test_size:
+    value: 0.2
+violence_prompts:
+    value:
+        - a fight between people
+        - people hitting and punching each other
+        - violent physical altercation
+        - people kicking and beating someone
+        - aggressive violent attack

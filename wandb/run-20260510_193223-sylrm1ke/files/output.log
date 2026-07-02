@@ -1,0 +1,25 @@
+  Loading CLIP (ViT-B/32)...
+  Tính embeddings lần đầu...
+
+  [Violence] 1000 video
+  Violence: 100%|█████████████████| 1000/1000 [25:03<00:00,  1.50s/it]
+
+  [NonViolence] 1000 video
+  NonViolence: 100%|██████████████| 1000/1000 [16:34<00:00,  1.01it/s]
+
+  Train: 1600  |  Test: 400
+
+  Đang chạy 3 chế độ...
+
+  [1] Chỉ Text    → Accuracy: 48.75%  F1: 46.75%
+  [2] Chỉ Image   → Accuracy: 99.00%  F1: 99.00%
+  [3] Kết hợp     → Accuracy: 99.00%  F1: 99.00%
+  📊 Chart lưu tại: D:\ThiGiacC\BTL\results\mode_comparison.png
+
+  ──────────────────────────────────────────────────
+  KẾT LUẬN:
+  Kết hợp tốt hơn Chỉ Text  : +50.2%
+  Kết hợp tốt hơn Chỉ Image : +0.0%
+  ──────────────────────────────────────────────────
+
+  ✅ Xem kết quả tại WandB!

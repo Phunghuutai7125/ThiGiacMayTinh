@@ -1,0 +1,30 @@
+  Loading CLIP (ViT-B/32) trên cpu...
+
+  Thu thập embeddings...
+
+  [Violence]  1000 video
+    encode: 100%|█████████████████| 1000/1000 [20:28<00:00,  1.23s/it]
+
+  [NonViolence]  1000 video
+    encode: 100%|█████████████████| 1000/1000 [15:50<00:00,  1.05it/s]
+
+  Tổng: 2000 video | Violence: 1000 | NonViolence: 1000
+
+  Cross-validation (5 fold)...
+    Fold 1/5  acc=98.44%  loss=0.0156
+    Fold 2/5  acc=98.75%  loss=0.0125
+    Fold 3/5  acc=98.75%  loss=0.0125
+    Fold 4/5  acc=99.06%  loss=0.0094
+    Fold 5/5  acc=98.44%  loss=0.0156
+
+  ──────────────────────────────────────────────────
+  KẾT QUẢ CUỐI
+  ──────────────────────────────────────────────────
+  Accuracy  : 99.00%
+  Precision : 99.00%
+  Recall    : 99.00%
+  F1-Score  : 99.00%
+  AUC-ROC   : 0.9996
+  Zero-shot : 63.75%  (so sánh)
+  CV Acc    : 98.69% ± 0.23%
+  ──────────────────────────────────────────────────

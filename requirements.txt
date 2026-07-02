@@ -1,0 +1,13 @@
+torch
+torchvision
+ftfy
+regex
+tqdm
+git+https://github.com/openai/CLIP.git
+opencv-python
+numpy
+scikit-learn
+matplotlib
+seaborn
+Pillow
+flask

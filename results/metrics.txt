@@ -1,0 +1,5 @@
+Accuracy : 99.00%
+Precision: 99.00%
+Recall   : 99.00%
+F1-Score : 99.00%
+Zero-shot: 63.75%
